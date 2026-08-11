@@ -1,2 +1,12 @@
-# android_device_Tecno_TecnoKL4
-tecno kl4
+# Android device tree for TECNO tssi (tssi_arm64_tecno)
+
+```
+#
+# Copyright (C) 2026 The Android Open Source Project
+# Copyright (C) 2026 SebaUbuntu's TWRP device tree generator
+#
+# SPDX-License-Identifier: Apache-2.0
+#
+
+```
+
