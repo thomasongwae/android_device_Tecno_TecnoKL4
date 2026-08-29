@@ -1,4 +1,4 @@
-# Android device tree for TECNO tssi (tssi_arm64_tecno)
+# Android device tree for TECNO POP 9 (KL4) tssi (tssi_arm64_tecno)
 
 ```
 #
